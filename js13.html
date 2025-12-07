@@ -1,0 +1,55 @@
+<html>
+<head>
+<script>
+function ch()
+{
+//window.alert("hi");
+var x=document.getElementById("a").value;
+//window.alert(x);
+var y=document.getElementById("b").value;
+//window.alert(y);
+var z=document.getElementById("c").value;
+//window.alert(z);
+if((x>y) && (x>z))
+{
+//window.alert("gretest value :- "+x);
+document.getElementById("h1").innerHTML=x;
+}
+else if((y>x) && (y>z))
+{
+//window.alert("gretest value :- "+y);
+document.getElementById("h1").innerHTML=y;
+
+}
+else
+{
+//window.alert("gretest value :- "+z);
+document.getElementById("h1").innerHTML=z;
+
+}
+}
+</script>
+</head>
+<body>
+<table>
+<tr>
+<td>Enter first no.</td>
+<td><input type="text" id="a"/></td>
+</tr>
+<tr>
+<td>Enter second no.</td>
+<td><input type="text" id="b"/></td>
+</tr>
+<tr>
+<td>Enter third no.</td>
+<td><input type="text" id="c"/></td>
+</tr>
+<tr>
+<td><input type="button" value="check" onclick="ch()"/></td>
+</tr>
+</table>
+ <h1>Greatest no.</h1>
+<h1 id="h1">	</h1>
+
+</body>
+</html>

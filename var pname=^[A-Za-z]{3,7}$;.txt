@@ -1,0 +1,16 @@
+var pname=/^[A-Za-z]{3,7}$/;
+var pmob=/^[0-9]{10}$/;
+ 
+Saman 
+---------
+/^= start
+
+$/=end
+
+[] - kya ktya allow karna hai 
+
+{} - kitna kitna allow karna hai 
+
+//
+
+pemail=/^[a-z0-9.-]+@[a-z0-9.-]+\.[a-z]{2,3}$/;9

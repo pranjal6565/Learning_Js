@@ -1,0 +1,99 @@
+<html>
+<head>
+<script>
+// required validation
+function ch()
+{
+//window.alert("hi hi");
+var name=document.getElementById("tb").value;
+//window.alert(name);
+var fname=document.getElementById("tb2").value;
+//window.alert(fname);
+var Mname=document.getElementById("tb3").value;
+//window.alert(Mname);
+var nnum=document.getElementById("tb4").value;
+//window.alert(nnum);
+
+
+if(name=="")
+{
+//window.alert("Not valid name");
+document.getElementById("sp").innerHTML="Invalid Name";
+document.getElementById("tb").style.border="2px solid red";
+}
+
+else
+{
+//window.alert("valid name");
+document.getElementById("sp").innerHTML="";
+document.getElementById("tb").style.border="";
+}
+if(fname=="")
+{
+//window.alert("Not valid name");
+document.getElementById("sp2").innerHTML="Invalid Name";
+document.getElementById("tb2").style.border="2px solid red";
+}
+
+else
+{
+//window.alert("valid name");
+document.getElementById("sp2").innerHTML="";
+document.getElementById("tb2").style.border="";
+}
+if(Mname=="")
+{
+//window.alert("Not valid name");
+document.getElementById("sp3").innerHTML="Invalid Name";
+document.getElementById("tb3").style.border="2px solid red";
+}
+
+else
+{
+//window.alert("valid name");
+document.getElementById("sp3").innerHTML="";
+document.getElementById("tb3").style.border="";
+}
+if(nnum=="")
+{
+//window.alert("Not valid name");
+document.getElementById("sp4").innerHTML="Invalid Name";
+document.getElementById("tb4").style.border="2px solid red";
+}
+
+else
+{
+//window.alert("valid name");
+document.getElementById("sp4").innerHTML="";
+document.getElementById("tb4").style.border="";
+}
+}
+</script>
+</head>
+<body>
+<table>
+<tr>
+<td>Name</td>
+<td><input type="text" id="tb"/></td>
+<td><span style="color:red; " id="sp"></span></td>
+</tr>
+<tr>
+<td>fName</td>
+<td><input type="text" id="tb2"/></td>
+<td><span style="color:red; " id="sp2"></span></td>
+</tr>
+<tr>
+<td>MName</td>
+<td><input type="text" id="tb3"/></td>
+<td><span style="color:red; " id="sp3"></span></td>
+</tr>
+<td>mobil</td>
+<td><input type="number" id="tb4"/></td>
+<td><span style="color:red; " id="sp4"></span></td>
+</tr>
+<tr>
+<td><input type="button" value="CHECK" onclick="ch()"/></td>
+</tr>
+<table>
+</body>
+</html>

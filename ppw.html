@@ -1,0 +1,31 @@
+<html>
+<head>
+<script>
+
+function ch()
+{
+//window.alert("hiiiiii");
+var pass=document.getElementById("pw").value;
+//window.alert(p);
+var ppass=/^[a-z]{3,20}+@[0-9]$/;
+if(!ppass.test(pass))
+{
+window.alert(" no valid");
+}
+else
+{
+window.alert("valide");
+}
+
+}
+</script>
+</head>
+<body>
+Passward
+<input type="password" id="pw"/>
+<span id="sp"></span>
+<br/>
+<input type="button" value="Check" onclick="ch()"/>
+
+</body>
+</html

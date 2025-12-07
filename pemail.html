@@ -1,0 +1,33 @@
+<html>
+<head>
+<script>
+function ch()
+{
+//window.alert("run js ");
+var em=document.getElementById("e").value;
+//window.alert(em);
+pemail=/^[a-z0-9.]+@[a-z0-9.]+\.[a-z]{2,3}$/;
+if(!pemail.test(em))
+{
+//window.alert("not valied");
+document.getElementById("sp").innerHTML="Not valide";
+document.getElementById("sp").style.color="red";
+document.getElementById("e").style.border="2px solid red";
+
+}
+else
+//window.alert("valid");
+document.getElementById("sp").innerHTML="Done";	
+document.getElementById("sp").style.color="green";
+document.getElementById("e").style.border="2px solid green";
+}
+</script>
+</head>
+<body>
+Email
+<input type="text" id="e"/>
+<span id="sp"></span>
+<br/>
+<input type="button" value="check" onclick="ch()"/>
+</body>
+</html>

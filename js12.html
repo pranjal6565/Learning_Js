@@ -1,0 +1,30 @@
+<html>
+<head>
+<script>
+function as()
+{
+//window.alert("hlo");
+var n=document.getElementById("tb").value;
+//window.alert(n);
+if(n%2==0)
+{
+//window.alert("even no.");
+document.getElementById("sp").innerHTML="Even no.";
+}
+else
+{
+//window.alert("odd no.");
+document.getElementById("sp").innerHTML="Odd no." ;
+}
+
+}
+</script>
+</head>
+<body>
+Enter a number
+<input type="text" id="tb"/>
+<span id="sp"></span>
+<br/>
+<input type="button" value="check" onclick="as()"/>
+</body>
+</html>

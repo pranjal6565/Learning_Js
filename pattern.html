@@ -1,0 +1,32 @@
+<html>
+<head>
+<script>
+//pattern validation
+function ch()
+{
+//window.alert("hi hi");
+var name=document.getElementById("tb").value;
+//window.alert(name);
+var pname=/^[A-za-z ]{3,20}$/;
+if(!pname.test(name))
+{
+document.getElementById("sp").innerHTML="Invalid Name";
+document.getElementById("tb").style.border="2px solid red";
+}
+else
+{
+document.getElementById("sp").innerHTML="";
+document.getElementById("tb").style.border="2px solid green";
+}
+}
+</script>
+</head>
+<body>
+Name
+<input type="text" id="tb"/>
+<span id="sp"style="color:red;"></span>
+<br/>
+
+<input type="button" value="check" onclick="ch()"/>
+</body>
+</html>

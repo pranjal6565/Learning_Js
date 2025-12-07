@@ -1,0 +1,65 @@
+<html>
+<head>
+<script>
+//length validation
+function ch()
+{
+//window.alert("hi hi");
+var num=document.getElementById("n").value;
+//window.alert(num);
+var num2=document.getElementById("n2").value;
+//window.alert(num2);
+var num3=document.getElementById("n3").value;
+//window.alert(num3);
+
+
+if(num.length!=10)
+{
+document.getElementById("sp").innerHTML="Invalid Number";
+document.getElementById("n").style.border="2px solid red";
+}
+else
+{
+document.getElementById("sp").innerHTML="";
+document.getElementById("n").style.border="";
+}
+if(num2.length!=12)
+{
+document.getElementById("sp2").innerHTML="Invalid Number";
+document.getElementById("n2").style.border="2px solid red";
+}
+else
+{
+document.getElementById("sp2").innerHTML="";
+document.getElementById("n2").style.border="";
+}
+if(num3.length!=12)
+{
+document.getElementById("sp3").innerHTML="Invalid Number";
+document.getElementById("n3").style.border="2px solid red";
+}
+else
+{
+document.getElementById("sp3").innerHTML="";
+document.getElementById("n3").style.border="";
+}
+}
+</script>
+</head>
+<body>
+Mobile No.
+<input type="number" id="n"/>
+<span style="color:red" id="sp"></span>
+<br/>
+Aadhar no.
+<input type="number" id="n2"/>
+<span style="color:red" id="sp2"></span>
+<br/>
+Account No.
+<input type="number" id="n3"/>
+<span style="color:red" id="sp3"></span>
+<br/>
+<input type="button" value="check" onclick="ch()"/>
+</body>
+
+</html>

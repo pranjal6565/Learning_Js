@@ -1,0 +1,30 @@
+<html>
+<head>
+<script>
+function ch()
+{
+//window.alert("hii hii");
+var t1=document.getElementById("h1").innerHTML;
+//window.alert(t1);
+var t2=document.getElementById("h2").innerHTML;
+//window.alert(t2);
+var Status=window.confirm("Are you want to swap ? ");
+//  window.alert(Status);
+if(Status==true)
+{
+document.getElementById("h1").innerHTML=t2;
+document.getElementById("h2").innerHTML=t1;
+}
+else
+{
+window.alert("Not swap you press cancel button");
+}
+}
+</script>
+</head>
+<body>
+<h1 id="h1">pranjal</h1>
+<h4 id="h2">chaurasiya</h4>
+<input type="button" value="SWAP" onclick="ch()"/>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<html>
+<head>
+<style>
+#slider
+{
+width:1000px;
+height:300px;
+border:1px solid;
+margin:30px auto;
+font-size:50px;
+color:white;
+text-align:center;
+
+}
+</style>
+<script>
+var img=["01.jpg","02.jpg","0.3.jpg"];
+var i=0;
+function slide()
+{
+//window.alert("hii hii");
+var div=document.getElementById("slider");
+//window.alert(div);
+div.style.backgroundImage="url('images/"+img[i]+"')";
+i++;
+if(img.length==i)
+{
+i=0;
+}
+window.setTimeout("slide()",3000);
+}
+</script>
+
+</head>
+<body onload="slide()">
+<div id="slider">
+Welcome To My World
+</div>
+</body>
+</html>
